@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}
+    LavaCactus
+{% endblock %}
+
+{% block body %}
+
+<div class="text-center bg-body-tertiary rounded-3">
+    <img src="{% static 'images/logo.png' %}" class="bi mt-4 mb-3" width="100" height="100">
+    <h1 class="text-body-emphasis">Добро пожаловать на мой сайт:)</h1>
+    <p class="col-lg-8 mx-auto fs-5 text-muted">
+    </p>
+    <div class="d-inline-flex gap-2 mb-5">
+        <a class="d-inline-flex align-items-center btn btn-primary btn-lg px-4 rounded-pill" href="https://hh.ru/resume/80cd9552ff050ab4dc0039ed1f79426f647578" target="_blank">Резюме</a>
+      <a class="btn btn-outline-secondary btn-lg px-4 rounded-pill" href="{% url '/contact.html' %}">Контакты</a>
+    </div>
+  </div>
+
+
+<div class="container">
+  <!-- Example row of columns -->
+  <div class="row">
+
+    <div class="col-lg-3 align-items-center">
+      <h2>Ведущий системный аналитик</h2>
+      <p>Коммуникабельная, Целеустремленная, Ответственная</p>
+    </div>
+
+    <div class="col-lg-3 align-items-center">
+      <h2>Высшее образование</h2>
+      <p>МПГУ Математика</p>
+      <p>(магистр)</p>
+    </div>
+
+    <div class="col-lg-3 align-items-center">
+      <h2>Повышение квалификации</h2>
+      <p>Основы тестирования программного обеспечения</p>
+      <p>(Универсариум)</p>
+   </div>
+
+    <div class="col-lg-3 align-items-center">
+      <h2>Курсы</h2>
+      <p>Практика разработки ТЗ на ПО</p>
+      <p>(Школа системного анализа)</p>
+   </div>
+
+
+  </div>
+</div>
+{% endblock %}
